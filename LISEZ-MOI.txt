@@ -1,0 +1,11 @@
+MENUS-VISUEL — VERSION STATIQUE POUR GITHUB PAGES
+
+1. Décompressez l’archive.
+2. Dans le dépôt GitHub mwaju25/Menus-visuel, téléversez index-menus-visuel.html à la racine (pas dans public).
+3. Remplacez l’ancien index-menus-visuel.html si GitHub le demande. Les fichiers Node (server.js, package.json) ne sont pas utilisés par GitHub Pages et peuvent rester sans effet.
+4. Dans Settings > Pages : Deploy from a branch, branche main, dossier /(root), puis Save.
+5. Adresse du site : https://mwaju25.github.io/Menus-visuel/index-menus-visuel.html
+
+La page choisit automatiquement l’image selon la date locale Europe/Brussels. Pour les prochains menus, fournissez-moi le nouveau menu : je vous remettrai un index-menus-visuel.html complet à remplacer.
+
+Images incluses : 18/12/2026 et 04/01/2027 au 08/01/2027. La journée du 06/01 utilise le visuel de l’assiette sous cloche.
